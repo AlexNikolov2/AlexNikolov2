@@ -3,7 +3,7 @@
 ## An ambitious young man
 
 * 22 Years Young And Strong👦
-* Studying at the Technical University of Sofia (3/4 years) 📚
+* Final-year engineering student at the Technical University of Sofia  📚
 * Graduated with Humanitarian Studies at SU "Nikola Vaptsarov" 🎓
 * Graduated as a JS Web Developer at Software University 💻
 * ABLE Mentor S18 Participant 🐔
